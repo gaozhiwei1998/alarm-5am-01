@@ -7,7 +7,7 @@ The alarm as a texting friend who remembers who you were at 11 p.m. 'Optimistic 
 import os
 
 LINE = "It's 5 a.m. You set me during your optimistic era last night. I don't make the rules, I just ring them. Get up, legend."
-# Gate from the competition rules: entry.txt, 1-140 characters.
+# Gate from the competition rules: entry.txt, 1-140 characters, UTF-8.
 GATE = 140
 
 
