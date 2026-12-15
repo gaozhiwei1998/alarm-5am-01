@@ -6,6 +6,17 @@ The alarm as a texting friend who remembers who you were at 11 p.m. 'Optimistic 
 """
 import os
 
+# Why this alarm text is built the way it is:
+# - The clock speaks like a friend who was there last
+#   night when the optimistic alarm got set.
+# - Optimistic era names that nightly delusion in two
+#   words everyone instantly recognises.
+# - I just ring them twists the rules cliche so the
+#   clock dodges all responsibility.
+# - Calling the sleeper legend is mock encouragement,
+#   the only tone a 5 a.m. text can get away with.
+# - It stays under the gate with room to spare, like
+#   a real text, not a speech.
 LINE = "It's 5 a.m. You set me during your optimistic era last night. I don't make the rules, I just ring them. Get up, legend."
 # Gate from the competition rules: entry.txt, 1-140 characters, UTF-8.
 GATE = 140
